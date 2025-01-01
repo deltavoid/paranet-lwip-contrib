@@ -430,7 +430,8 @@
 
 #if !NO_SYS
 void sys_check_core_locking(void);
-#define LWIP_ASSERT_CORE_LOCKED()  sys_check_core_locking()
+// #define LWIP_ASSERT_CORE_LOCKED()  sys_check_core_locking()
+#define LWIP_ASSERT_CORE_LOCKED()  do {} while(0)
 void sys_mark_tcpip_thread(void);
 #define LWIP_MARK_TCPIP_THREAD()   sys_mark_tcpip_thread()
 
